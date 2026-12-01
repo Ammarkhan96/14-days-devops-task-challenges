@@ -1,0 +1,35 @@
+================================
+     LINUX SERVER MONITOR       
+================================
+
+DATE:
+Mon Nov  9 10:48:53 PM PKT 2026
+
+HOSTNAME:
+fpe-Latitude-E5470
+
+UPTIME:
+ 22:48:53 up  2:23,  2 users,  load average: 2.46, 2.86, 2.73
+
+CPU CORES:
+4
+
+MEMORY USAGE:
+               total        used        free      shared  buff/cache   available
+Mem:           7.5Gi       5.4Gi       276Mi       246Mi       2.4Gi       2.1Gi
+Swap:             0B          0B          0B
+
+DISK USAGE:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p2  233G  130G   92G  59% /
+
+TOP 5 MEMORY PROCESSES:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+fpe         7879 27.4  8.8 1482093220 699588 ?   Sl   20:26  39:08 /opt/google/chrome/chrome --type=renderer --crashpad-handler-pid=7058 --enable-crash-reporter=508fa0a4-d16b-421e-8698-c3bbd4a9014a, --origin-trial-disabled-features=CanvasTextNg|WebAssemblyCustomDescriptors --change-stack-guard-on-fork=enable --ozone-platform=wayland --disable-gpu-compositing --lang=en-US --num-raster-threads=2 --enable-main-frame-before-activation --renderer-client-id=16 --time-ticks-at-unix-epoch=-1794237896966126 --launch-time-ticks=89799095 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,7663597808752262461,18423871021828169886,2097152 --field-trial-handle=3,i,9485328535643788522,903191033668206304,262144 --disable-features=EyeDropper --variations-seed-version --trace-process-track-uuid=3190709001304541078
+fpe         8148  4.4  8.0 1459830820 637912 ?   Sl   20:26   6:17 /opt/google/chrome/chrome --type=renderer --crashpad-handler-pid=7058 --enable-crash-reporter=508fa0a4-d16b-421e-8698-c3bbd4a9014a, --origin-trial-disabled-features=CanvasTextNg|WebAssemblyCustomDescriptors --change-stack-guard-on-fork=enable --ozone-platform=wayland --disable-gpu-compositing --lang=en-US --num-raster-threads=2 --enable-main-frame-before-activation --renderer-client-id=17 --time-ticks-at-unix-epoch=-1794237896966126 --launch-time-ticks=92155837 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,1005348877271452866,10243876719263107408,2097152 --field-trial-handle=3,i,9485328535643788522,903191033668206304,262144 --disable-features=EyeDropper --variations-seed-version --trace-process-track-uuid=3190709002241582927
+fpe        10287  6.8  6.0 1459826140 476936 ?   Sl   20:37   8:55 /opt/google/chrome/chrome --type=renderer --crashpad-handler-pid=7058 --enable-crash-reporter=508fa0a4-d16b-421e-8698-c3bbd4a9014a, --origin-trial-disabled-features=CanvasTextNg|WebAssemblyCustomDescriptors --change-stack-guard-on-fork=enable --ozone-platform=wayland --disable-gpu-compositing --lang=en-US --num-raster-threads=2 --enable-main-frame-before-activation --renderer-client-id=61 --time-ticks-at-unix-epoch=-1794237896966126 --launch-time-ticks=766866507 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,10054669591132447341,3126577015624577074,2097152 --field-trial-handle=3,i,9485328535643788522,903191033668206304,262144 --disable-features=EyeDropper --variations-seed-version --trace-process-track-uuid=3190709043471424283
+fpe         4343 12.4  4.8 4896388 385596 ?      Ssl  20:25  17:51 /usr/bin/gnome-shell
+fpe         7043  3.7  4.7 51140332 374604 ?     SLl  20:26   5:24 /opt/google/chrome/chrome
+
+================================
+     MONITORING COMPLETE        
